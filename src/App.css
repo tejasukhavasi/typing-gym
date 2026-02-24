@@ -1,0 +1,611 @@
+/* ============ App Layout ============ */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  text-align: center;
+  padding: 1rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.title-typing {
+  color: var(--primary);
+}
+
+.title-gym {
+  color: var(--success);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+}
+
+/* ============ Buttons ============ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.btn-large {
+  padding: 1rem 2.5rem;
+  font-size: 1.25rem;
+  border-radius: 16px;
+}
+
+.btn-small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+/* ============ Home Screen ============ */
+.home-screen {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.home-hero {
+  margin-bottom: 3rem;
+}
+
+.home-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.home-subtitle {
+  color: var(--text-light);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* ============ Level Select ============ */
+.level-select {
+  width: 100%;
+}
+
+.level-select-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+}
+
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.level-card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: inherit;
+}
+
+.level-unlocked:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.level-locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.level-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.level-locked .level-number {
+  background: var(--text-light);
+}
+
+.level-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.level-desc {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.level-stars {
+  font-size: 1.2rem;
+  margin-top: 0.25rem;
+}
+
+.star-filled {
+  color: #f6ad55;
+}
+
+.star-empty {
+  color: var(--border);
+}
+
+.level-lock {
+  font-size: 1.5rem;
+  margin-top: 0.25rem;
+}
+
+/* ============ Exercise Screen ============ */
+.exercise-screen {
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.exercise-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.exercise-header h2 {
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.exercise-number {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+/* ============ Progress Bar ============ */
+.progress-bar-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.progress-bar-track {
+  flex: 1;
+  height: 10px;
+  background: var(--border);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.15s ease;
+}
+
+.progress-bar-text {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  min-width: 60px;
+  text-align: right;
+}
+
+/* ============ Typing Area ============ */
+.typing-area {
+  width: 100%;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.prompt-display {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.75rem;
+  line-height: 2.2;
+  letter-spacing: 0.05em;
+  word-wrap: break-word;
+  min-height: 3rem;
+}
+
+.char {
+  position: relative;
+  transition: color 0.1s;
+}
+
+.char-pending {
+  color: var(--text-light);
+}
+
+.char-correct {
+  color: var(--success);
+}
+
+.char-incorrect {
+  color: var(--danger);
+  text-decoration: underline;
+  text-decoration-color: var(--danger);
+}
+
+.char-current {
+  color: var(--text);
+  background: #e8e0ff;
+  border-radius: 3px;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    background: #d4c8ff;
+  }
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* ============ Virtual Keyboard ============ */
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+}
+
+.keyboard-row {
+  display: flex;
+  gap: 5px;
+}
+
+.key {
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  transition: all 0.15s;
+  position: relative;
+  user-select: none;
+}
+
+.key-target {
+  transform: scale(1.1);
+  box-shadow: var(--shadow-lg);
+  z-index: 1;
+}
+
+.key-correct {
+  background: var(--success) !important;
+  color: white;
+  border-color: var(--success) !important;
+}
+
+.key-incorrect {
+  background: var(--danger) !important;
+  color: white;
+  border-color: var(--danger) !important;
+  animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+  25% { transform: scale(1.1) translateX(-4px); }
+  50% { transform: scale(1.1) translateX(4px); }
+  75% { transform: scale(1.1) translateX(-2px); }
+  100% { transform: scale(1.1) translateX(0); }
+}
+
+.key-label {
+  font-size: 0.85rem;
+}
+
+.key-finger {
+  font-size: 0.55rem;
+  font-weight: 700;
+  position: absolute;
+  bottom: 2px;
+}
+
+.key-space {
+  width: 280px;
+  font-size: 0.75rem;
+  color: var(--text-light);
+}
+
+/* ============ Results ============ */
+.results {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.results-header {
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius);
+  width: 100%;
+}
+
+.results-pass {
+  background: linear-gradient(135deg, #c6f6d5, #e8f5e9);
+  color: #22543d;
+}
+
+.results-fail {
+  background: linear-gradient(135deg, #fed7d7, #fff5f5);
+  color: #742a2a;
+}
+
+.results-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.results-header p {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.results-stats {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.result-stat {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow);
+  min-width: 90px;
+}
+
+.result-stat-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.result-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.results-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ============ Badges ============ */
+.badges {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.badges-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.badge-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  width: 80px;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.badge-earned {
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.badge-earned:hover {
+  transform: scale(1.05);
+}
+
+.badge-locked {
+  opacity: 0.4;
+}
+
+.badge-icon {
+  font-size: 1.8rem;
+}
+
+.badge-name {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+/* New badges animation */
+.new-badges {
+  width: 100%;
+  text-align: center;
+  animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.new-badges h3 {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.new-badge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.new-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #fefcbf, #fef3c7);
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.new-badge-icon {
+  font-size: 2rem;
+}
+
+.new-badge-name {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.new-badge-desc {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 600px) {
+  .home-title {
+    font-size: 2.5rem;
+  }
+
+  .prompt-display {
+    font-size: 1.3rem;
+  }
+
+  .key {
+    width: 32px;
+    height: 40px;
+    font-size: 0.7rem;
+  }
+
+  .key-space {
+    width: 180px;
+  }
+
+  .keyboard-row {
+    gap: 3px;
+  }
+
+  .level-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}
