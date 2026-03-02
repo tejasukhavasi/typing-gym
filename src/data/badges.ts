@@ -86,7 +86,7 @@ export const BADGES: Badge[] = [
     description: 'Complete at least one exercise in every level',
     icon: '\u{1F3C6}',
     check: (state) => {
-      for (let level = 1; level <= 12; level++) {
+      for (let level = 1; level <= 13; level++) {
         const hasCompleted = Object.entries(state.exercises).some(
           ([key, e]) => key.startsWith(`${level}-`) && e.completedAt !== null
         );
