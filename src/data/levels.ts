@@ -206,6 +206,24 @@ export const LEVELS: Level[] = [
       'keep going and do not give up',
     ]),
   },
+  {
+    id: 13,
+    name: 'Paragraphs',
+    description: 'Longer passages to build real typing endurance',
+    keys: [],
+    exercises: makeExercises(13, [
+      'the sun rose over the quiet hills and filled the air with a golden glow. birds woke up and filled the world with their songs. it was going to be a good day.',
+      'she walked along the old road with her hands in her pockets. the wind was cool and the leaves were just starting to fall. she had nowhere to be and she liked it that way.',
+      'he opened the door and stepped inside. the room was dark but he could hear the soft hum of a fan. he set his bag down and reached for the light.',
+      'the dog ran across the field as fast as it could. its ears flapped in the wind and its tail wagged with pure joy. there was nothing quite like a good run on a cool morning.',
+      'rain fell on the roof all through the night. she sat by the window with a warm cup of tea and watched the drops slide down the glass. the world outside looked fresh and clean.',
+      'he picked up the old book and blew the dust off its cover. the pages were soft and worn from years of use. he turned to the first page and began to read.',
+      'the park was full of people on that warm afternoon. kids played on the swings while their parents talked on the benches. a few joggers ran along the path near the lake.',
+      'she typed line after line without stopping to rest. her fingers moved with a smooth and steady flow. the words appeared on the screen almost as fast as she could think of them.',
+      'the train pulled into the station right on time. people rushed to find their seats and stow their bags. within a few minutes the doors closed and the train rolled forward again.',
+      'learning to type well is a skill that pays off for the rest of your life. it takes practice and patience but the results are worth it. keep at it and you will see real progress.',
+    ]),
+  },
 ];
 
 export function getLevel(id: number): Level | undefined {
